@@ -1,0 +1,6 @@
+/.idea/
+/var/
+!/var/data.db
+/vendor/
+/phpunit.xml
+.phpunit.result.cache
