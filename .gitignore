@@ -1,5 +1,5 @@
 /.idea/
-/var/
+/var/*
 !/var/data.db
 /vendor/
 /phpunit.xml
