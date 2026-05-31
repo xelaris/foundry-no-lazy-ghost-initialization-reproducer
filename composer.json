@@ -10,7 +10,7 @@
         }
     },
     "require": {
-        "php": "8.4.*",
+        "php": "8.5.*",
         "doctrine/doctrine-bundle": "^2.18",
         "doctrine/orm": "^2.20",
         "symfony/framework-bundle": "^6.4"
